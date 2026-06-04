@@ -143,5 +143,3 @@ print("3. Salir")
 print("1. Jugar")
 print("2. Reiniciar")
 print("3. Salir")
-
-   
